@@ -63,3 +63,6 @@ A vector that gives the designer some additional information inside Sandbox:
 * `void OnSpawn()` - called when the entity is spawned.
 * `bool OnRemove()` - called when an attempt to remove the entity is made. If the entity is in a state whereby removing it would cause issues (ie, an ongoing operation), return false to disallow the attempt.
 * `void OnUpdate()` - called once per frame.
+
+## Notes
+At present, all entities are spawned within the Default category in Sandbox. This is not by design and will hopefully be corrected soon.
