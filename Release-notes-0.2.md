@@ -19,3 +19,4 @@ CryMono 0.2 is the upcoming release we have planned for CryMono. This release wi
 - Made use of the newly refactored RemoveScriptInstance function for all scripts.
 - Removed Release() functionality from IMonoScript, they are now created / deleted internally.
 - Added copyright details & file information to Mono headers.
+- Fixed broken CVar registering process.
