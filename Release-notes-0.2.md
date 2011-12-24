@@ -20,3 +20,4 @@ CryMono 0.2 is the upcoming release we have planned for CryMono. This release wi
 - Removed Release() functionality from IMonoScript, they are now created / deleted internally.
 - Added copyright details & file information to Mono headers.
 - Fixed broken CVar registering process.
+- Support for express editions of Visual Studio 2010.
