@@ -1,52 +1,46 @@
-# Integrating CryMono into an existing CryENGINE project
-This article is under construction.
+*Integrating CryMono into an existing CryENGINE project*
 
-## Supported CryENGINE titles
-CryMono is developed using the latest version of the CryENGINE3 Free SDK, but should work on most CryENGINE titles shipping with C++ source code without any significant issues.
-
-## Modifying CryGame to make use of CryMono
-
-### GameStartup.h
+_GameStartup.h_
 
 * Add:
 
-`#include <IMonoScriptSystem.h>`
+<pre><code>#include <IMonoScriptSystem.h></code></pre>
 
 * Add within CGameStartup:
 
-`static bool InitCryMono();`
+<pre><code>static bool InitCryMono();</code></pre>
 
-`static IMonoPtr m_pCryMono;`
+<pre><code>static IMonoPtr m_pCryMono;</code></pre>
 
-### GameStartup.cpp
+_GameStartup.cpp_
 
 * Add: 
 
-`#include <CryExtension/CryCreateClassInstance.h> `
+<pre><code>#include <CryExtension/CryCreateClassInstance.h> </code></pre>
 
-`IMonoPtr CGameStartup::m_pCryMono;`
+<pre><code>IMonoPtr CGameStartup::m_pCryMono;</code></pre>
 
 * Add to the top of the CGameStartup destructor:
 
-`if(m_pCryMono)
-	m_pCryMono->Release();`
+<pre><code>if(m_pCryMono)
+	m_pCryMono->Release();</code></pre>
 
 * Add before REGISTER_COMMAND("g_loadMod", RequestLoadMod, VF_NULL, ""); in CGameStartup::Init:
 
-`InitCryMono();`
+`InitCryMono();</code></pre>
 
 * Add before LOADING_DONE; in CGameStartup::Init:
 
-`m_pCryMono->PostInit();`
+<pre><code>m_pCryMono->PostInit();</code></pre>
 
 * Add after returnCode = m_pMod->Update(haveFocus, updateFlags); in CGameStartup::Update:
 
-`if(gEnv->pMonoScriptSystem)
-	gEnv->pMonoScriptSystem->Update();`
+<pre><code>if(gEnv->pMonoScriptSystem)
+	gEnv->pMonoScriptSystem->Update();</code></pre>
 
 * Add:
 
-`bool CGameStartup::InitCryMono()
+<pre><code>bool CGameStartup::InitCryMono()
 {
 	bool result = false;
 
@@ -73,4 +67,4 @@ CryMono is developed using the latest version of the CryENGINE3 Free SDK, but sh
 	}
 
 	return true;
-}`
+}</code></pre>
