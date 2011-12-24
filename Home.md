@@ -7,15 +7,18 @@
 * [[Integrating CryMono into an existing CryENGINE project]]
 
 # [[MonoScriptSystem]]
-The MonoScriptSystem (accessed via gEnv->pMonoScriptSystem) is the main module of the CryMono implementation and handles everything from Mono initialization to C# script invokes.
+The MonoScriptSystem (accessed via gEnv->pMonoScriptSystem) is the main module of the CryMono implementation and handles everything from Mono initialization to managed code invokes.
 
 ## Subsystems
 MonoScriptSystem features a couple of subsystems intended to host functionality intended for specific CryENGINE systems, i.e. the EntitySystem. These subsystems communicate with C# using [[ScriptBinds]], static methods used to for example registering entities.
 
 ### [[EntitySystem]]
+The EntitySystem handles registering entities and setting / getting vital entity data i.e. world position when invoked by managed code.
 
 ### [[FlowSystem]]
+Shipped with CryMono 0.2, handles registering flow nodes and serves as a way for nodes to easily check whether ports are open etc.
 
 ### [[CryConsole]]
+A multi-purpose class used for logging and handling of CVars / CCommands.
 
 ### [[GameRules]]
