@@ -2,6 +2,8 @@
 * Current Version: [[0.1|Release-notes-0.1]]
 * Next Release: [[0.2|Release-notes-0.2]]
 
+For detailed update information on earlier versions, see [[Release Notes]].
+
 # Technical Documentation
 
 * [[Integrating CryMono into an existing CryENGINE project]]
