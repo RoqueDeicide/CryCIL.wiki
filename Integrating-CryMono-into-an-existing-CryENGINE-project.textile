@@ -43,7 +43,7 @@
 <pre><code>if(gEnv->pMonoScriptSystem)
 	gEnv->pMonoScriptSystem->Update();</code></pre>
 
-* Add:
+## Add:
 
 <pre><code>bool CGameStartup::InitCryMono()
 {
@@ -73,3 +73,19 @@
 
 	return true;
 }</code></pre>
+
+## Add to the end of CGameStartup::InitFramework:
+<pre><code>gEnv->pGameFramework = m_pFramework</code></pre>
+
+# *ISystem.h* (CryCommon)
+
+## Add after struct IOutputPrintSink declaration:
+<pre><code>struct IMonoScriptSystem;</code></pre>
+
+## Add to the end of the SSystemGlobalEnvironment struct declaration:
+<pre><code>IMonoScriptSystem *pMonoScriptSystem;</code></pre>
+
+# *CryModuleDefs.h* (CryCommon)
+
+## Add after eCryM_Launcher:
+<pre><code>eCryM_Mono</code></pre>
