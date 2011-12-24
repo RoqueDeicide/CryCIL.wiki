@@ -1,12 +1,15 @@
 *Integrating CryMono into an existing CryENGINE project*
 
-_GameStartup.h_
+# *Adding the CryMono headers to your project*
+// TODO
 
-* Add:
+# *GameStartup.h*
+
+## Add:
 
 <pre><code>#include <IMonoScriptSystem.h></code></pre>
 
-* Add within CGameStartup:
+## Add within CGameStartup:
 
 <pre><code>static bool InitCryMono();</code></pre>
 
@@ -14,28 +17,28 @@ _GameStartup.h_
 
 ***
 
-_GameStartup.cpp_
+# *GameStartup.cpp*
 
-* Add: 
+## Add: 
 
 <pre><code>#include <CryExtension/CryCreateClassInstance.h> </code></pre>
 
 <pre><code>IMonoPtr CGameStartup::m_pCryMono;</code></pre>
 
-* Add to the top of the CGameStartup destructor:
+## Add to the top of the CGameStartup destructor:
 
 <pre><code>if(m_pCryMono)
 	m_pCryMono->Release();</code></pre>
 
-* Add before REGISTER_COMMAND("g_loadMod", RequestLoadMod, VF_NULL, ""); in CGameStartup::Init:
+## Add before REGISTER_COMMAND("g_loadMod", RequestLoadMod, VF_NULL, ""); in CGameStartup::Init:
 
 `InitCryMono();</code></pre>
 
-* Add before LOADING_DONE; in CGameStartup::Init:
+## Add before LOADING_DONE; in CGameStartup::Init:
 
 <pre><code>m_pCryMono->PostInit();</code></pre>
 
-* Add after returnCode = m_pMod->Update(haveFocus, updateFlags); in CGameStartup::Update:
+## Add after returnCode = m_pMod->Update(haveFocus, updateFlags); in CGameStartup::Update:
 
 <pre><code>if(gEnv->pMonoScriptSystem)
 	gEnv->pMonoScriptSystem->Update();</code></pre>
