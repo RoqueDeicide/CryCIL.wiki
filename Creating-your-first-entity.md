@@ -44,7 +44,7 @@ A basic string:
 
 A float value that can't be negative with a cap of 9001:
 
-    [EditorProperty(Min=0, Max=9001)
+    [EditorProperty(Min=0, Max=9001)]
     public float constrainedNumber;
 
 A string value that actually represents the path to a mesh:
@@ -54,7 +54,7 @@ A string value that actually represents the path to a mesh:
 
 A vector that gives the designer some additional information inside Sandbox:
 
-    [EditorProperty(Description="The entity will seek targets using this location as a starting point"]
+    [EditorProperty(Description="The entity will seek targets using this location as a starting point")]
     public Vec3 targetLocation;
 
 **A bug in the current release means that boolean types are not supported. Consider using an integer limited to 0 and 1 to replicate boolean functionality.**
