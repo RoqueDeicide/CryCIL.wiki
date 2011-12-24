@@ -12,6 +12,8 @@ _GameStartup.h_
 
 <pre><code>static IMonoPtr m_pCryMono;</code></pre>
 
+***
+
 _GameStartup.cpp_
 
 * Add: 
