@@ -1,11 +1,11 @@
 # CryMono 0.2
 CryMono 0.2 is the upcoming release we have planned for CryMono. This release will focus on improving existing functionality and also introducing Flowgraph node creation via C#.
 
-# Highlights
+## Highlights
 * C# Flownode creation support
 * Support for express editions of Visual Studio 2010.
 
-# Changelog
+## Changelog
 - Renamed Entity.Spawn to InternalSpawn to avoid conflicts.
 - Changed Get / SetProperty in Entity from public to internal.
 - Expanded player entity with health functionality.
@@ -24,7 +24,7 @@ CryMono 0.2 is the upcoming release we have planned for CryMono. This release wi
 # CryMono 0.1
 CryMono 0.1 was the first version we shipped, which included the most basic functionality needed to get started with C# scripting in CryENGINE.
 
-# Highlights
+## Highlights
 * C# Entity & Game Rules scripting
 * CryConsole logging / CVar handler.
 * JIT (Just-In-Time) compiled scripts & compile to dll support.
