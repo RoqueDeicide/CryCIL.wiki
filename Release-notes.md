@@ -24,6 +24,7 @@ CryMono 0.2 is the upcoming release we have planned for CryMono. This release wi
 - Fixed possible crash where IMonoScript::CallMethod invoking a non-existent method could crash the game.
 - Fixed crash triggered by attempting to instantiate a non-compiled script.
 - Fixed severe issue where CryScriptCompiler.GetScriptInstanceById would always return default script instance if script was not the first to be compiled.
+- Moved out main Manager.InvokeScriptFunction logic to new ScriptCompiler.InvokeScriptFunction method. 
 
 # CryMono 0.1
 CryMono 0.1 was the first version we shipped, which included the most basic functionality needed to get started with C# scripting in CryENGINE.
