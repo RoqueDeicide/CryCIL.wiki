@@ -4,6 +4,7 @@ CryMono 0.2 is the upcoming release we have planned for CryMono. This release wi
 # Highlights
 * C# Flownode creation support
 * Support for express editions of Visual Studio 2010.
+* Sample GameDLL project.
 
 # Minor Features
 * Added documentation within Visual Studio
