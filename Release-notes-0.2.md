@@ -4,7 +4,7 @@ CryMono 0.2 is the upcoming release we have planned for CryMono. This release wi
 # Highlights
 * C# Flownode creation support
 * Support for express editions of Visual Studio 2010.
-* Sample GameDLL project.
+* Sample GameDLL project. Large portions of Lua logic replaced with all-new C# functionality.
 
 # Minor Features
 * Added documentation within Visual Studio
@@ -29,3 +29,4 @@ CryMono 0.2 is the upcoming release we have planned for CryMono. This release wi
 - Fixed crash triggered by attempting to instantiate a non-compiled script.
 - Fixed severe issue where CryScriptCompiler.GetScriptInstanceById would always return default script instance if script was not the first to be compiled.
 - Moved out main Manager.InvokeScriptFunction logic to new ScriptCompiler.InvokeScriptFunction method. 
+- Merged Managed libraries Manager.dll & BaseClassLibrary.dll to glorious supreme master race CryBrary.dll.
