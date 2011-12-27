@@ -5,6 +5,9 @@ CryMono 0.2 is the upcoming release we have planned for CryMono. This release wi
 * C# Flownode creation support
 * Support for express editions of Visual Studio 2010.
 
+# Minor Features
+* Added documentation within Visual Studio
+
 # Changelog
 - Renamed Entity.Spawn to InternalSpawn to avoid conflicts.
 - Changed Get / SetProperty in Entity from public to internal.
