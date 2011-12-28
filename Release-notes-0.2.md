@@ -30,3 +30,4 @@ CryMono 0.2 is the upcoming release we have planned for CryMono. This release wi
 - Fixed severe issue where CryScriptCompiler.GetScriptInstanceById would always return default script instance if script was not the first to be compiled.
 - Moved out main Manager.InvokeScriptFunction logic to new ScriptCompiler.InvokeScriptFunction method. 
 - Merged Managed libraries Manager.dll & BaseClassLibrary.dll to glorious supreme master race CryBrary.dll.
+- Added support for constructor parameters in IMonoScriptSystem::InstantiateScript.
