@@ -9,6 +9,7 @@ CryMono 0.2 is the upcoming release we have planned for CryMono. This release wi
 
 # Minor Features
 * Added documentation within Visual Studio
+* CMonoSerializable class used to allow serialization on Mono objects.
 
 # Changelog
 - [C#] Renamed Entity.Spawn to InternalSpawn to avoid conflicts.
