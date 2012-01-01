@@ -36,3 +36,4 @@ CryMono 0.2 is the upcoming release we have planned for CryMono. This release wi
 - [C#] Updated CryPath.GetGameFolder to make use of the sys_game_folder CVar.
 - [C++] Improved IMonoArray insert methods to be more easily used.
 - [C++] Added functionality to insert mono types into IMonoArray's.
+- [C++] Renamed MonoString.h in Interfaces folder to MonoManagedTypes, now includes mono::array type.
