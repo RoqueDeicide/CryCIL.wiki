@@ -2,6 +2,7 @@
 CryMono 0.3 is the next major release we have planned for CryMono.
 
 # Highlights
-- MonoDevelop debugging support
+Secret!
 
 # Changelog
+* [C++] Removed InsertArray & InsertString methods in IMonoArray; Insert should now be used for all object types.
