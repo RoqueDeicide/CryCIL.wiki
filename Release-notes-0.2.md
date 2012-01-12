@@ -2,16 +2,15 @@
 CryMono 0.2 is the upcoming release we have planned for CryMono. This release will focus on improving existing functionality and also introducing Flowgraph node creation via C#.
 
 # Highlights
-* C# Flownode creation support
+* C# Flownode creation support.
 * Support for express editions of Visual Studio 2010.
 * Sample GameDLL project. Large portions of Lua logic replaced with all-new C# functionality.
-* Client-Server / Client-Client communication support via C#.
 
 # Minor Features
-* Added documentation within Visual Studio
-* CMonoSerializable class used to allow serialization on Mono objects.
+* Added documentation within Visual Studio.
+* WIP mono object network serialization support.
 
-# Changelog
+# Partial Changelog
 - [C#] Renamed Entity.Spawn to InternalSpawn to avoid conflicts.
 - [C#] Changed Get / SetProperty in Entity from public to internal.
 - [C#] Expanded player entity with health functionality.
