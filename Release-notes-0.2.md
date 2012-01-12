@@ -9,8 +9,13 @@ CryMono 0.2 is the upcoming release we have planned for CryMono. This release wi
 # Minor Features
 * Added documentation within Visual Studio.
 * WIP mono object network serialization support.
+* New wrappers within 'mono' namespace used to easily convert mono arrays and strings to the C++ equivalent.
+* Moved out C# <-> C++ object conversion utils from MonoScriptSystem to new MonoConverter class. (Accessed via MonoScriptSystem)
+* Added support for custom C# class retrieval and instantiation to IMonoScriptSystem.
 
 # Partial Changelog
+The changelog below was constructed during development of CryMono 0.2, and may not be entirely accurate due to the ways of continuously expanding and fine-tuned code-bases. Note that this changelog is not complete, as we can be quite forgetful to update the changelog sometimes!
+
 - [C#] Renamed Entity.Spawn to InternalSpawn to avoid conflicts.
 - [C#] Changed Get / SetProperty in Entity from public to internal.
 - [C#] Expanded player entity with health functionality.
