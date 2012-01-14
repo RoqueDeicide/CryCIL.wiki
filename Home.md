@@ -8,6 +8,8 @@ For detailed update information on earlier versions, see [[Release Notes]].
 
 * [[Integrating CryMono into an existing CryENGINE project]]
 
+* [[http://crymono.inkdev.net|CryMono Interface Generated Documentation]]
+
 # [[MonoScriptSystem]]
 The MonoScriptSystem (accessed via gEnv->pMonoScriptSystem) is the main module of the CryMono implementation and handles everything from Mono initialization to managed code invokes.
 
