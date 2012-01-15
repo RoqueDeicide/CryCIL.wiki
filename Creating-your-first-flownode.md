@@ -1,4 +1,4 @@
-# The Basics
+## The Basics
 
 To begin, we need a C# file for this node. FlowNode scripts are stored under `engine\Game\Scripts\FlowNodes`.
 
@@ -16,11 +16,11 @@ public class SampleNode : BaseFlowNode
 }
 </pre>
 
-# Adding Outputs
+## Adding Outputs
 
 Output ports are defined as static integer fields decorated with the @[OutputPort]@ attribute, which requires a type declaration from the `NodePortType` enum.
 
-## Output Examples
+### Output Examples
 
 **A void output** (sends no value, can be thought of as "just a trigger")
 
@@ -36,11 +36,11 @@ public static int activatedOutput;
 public static int integerOutput;
 </pre>
 
-## Calling Outputs
+### Calling Outputs
 
 Outputs are called through `ActivateOutput(ouputId, value)`. This is not type safe, so ensure you're sending the correct values to the correct ports.
 
-# Adding Inputs
+## Adding Inputs
 
 Input ports are defined as functions decorated with the `[InputPort]` attribute, and must have either one of the following types as a the sole parameter, or accept no arguments:
 
@@ -73,6 +73,6 @@ public void OnIntTriggered(int value)
 }
 </pre>
 
-# Additional Info
+## Additional Info
 
 At present, a maximum of 20 outputs and 20 inputs are supported due to C++ engine restrictions.
