@@ -74,6 +74,19 @@ public void OnIntTriggered(int value)
 }
 </pre>
 
+### Retrieving port values
+
+In some situations, storing input values in managed memory is not a perfect solution because flowgraph inputs can be set to have default values. To solve this, we included Get...Value functions for each type.
+
+<pre>
+[InputPort(Name = "Activate", Description = "Firing a default or set value")]
+public void OnActivateTriggered()
+{
+	CryConsole.LogAlways("The activate port was triggered.");
+	ActivateOutput(integerOutput, GetIntValue(intInput));
+}
+</pre>
+
 ## Additional Info
 
 At present, a maximum of 20 outputs and 20 inputs are supported due to C++ engine restrictions.
