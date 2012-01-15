@@ -18,7 +18,7 @@ public class SampleNode : BaseFlowNode
 
 ## Adding Outputs
 
-Output ports are defined as static integer fields decorated with the @[OutputPort]@ attribute, which requires a type declaration from the `NodePortType` enum.
+Output ports are defined as static integer fields decorated with the `[OutputPort]` attribute, which requires a type declaration from the `NodePortType` enum.
 
 ### Output Examples
 
