@@ -1,6 +1,6 @@
 ## The Basics
 
-To begin, we need a C# file for this node. FlowNode scripts are stored under `engine\Game\Scripts\FlowNodes`.
+To begin, we need a C# file for this node. FlowNode scripts are stored under `SDK\Game\Scripts\FlowNodes`.
 
 To access the `BaseFlowNode` parent class from which all nodes must derive, you need to import the CryENGINE library which includes our base class library. To do this, add `using CryEngine;` to the beginning of the file.
 
