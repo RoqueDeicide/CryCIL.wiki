@@ -1,14 +1,14 @@
 ## The Basics
-To start off, we need a C# file for this entity. Entity scripts are stored under `engine\Game\Scripts\Entities` (future feature: subfolders will define the entity's category).
+To start off, we need a C# file for this entity. Entity scripts are stored under `SDK\Game\Scripts\Entities` (future feature: subfolders will define the entity's category).
 
-To access the `Entity` parent class from which entities must derive, you need to import the CryENGINE library which includes our base class library. To do this, add `using CryEngine;` to the beginning of the file.
+To access the `BaseEntity` parent class from which entities must derive, you need to import the CryENGINE library which includes our base class library. To do this, add `using CryEngine;` to the beginning of the file.
 
-Now, write your class definition. Your class also needs to use the [Entity] attribute to define additional entity metadata. If you are deriving directly from `Entity`, your file should now look like this:
+Now, write your class definition. Your class also needs to use the `[Entity]` attribute to define additional entity metadata. If you are deriving directly from `BaseEntity`, your file should now look like this:
 
     using CryEngine;
 
     [Entity(Category="TestCategory", EditorHelper="Editor/Objects/anchor.cgf", Icon="", Flags=EntityClassFlags.Default)]
-    public class MyEntity : Entity
+    public class MyEntity : BaseEntity
     {
 
     }
