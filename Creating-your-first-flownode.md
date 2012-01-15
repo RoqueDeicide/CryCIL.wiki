@@ -59,6 +59,7 @@ Input ports are defined as functions decorated with the `[InputPort]` attribute,
 public void OnActivateTriggered()
 {
 	CryConsole.LogAlways("The activate port was triggered.");
+	ActivateOutput(voidOutput);
 }
 </pre>
 
