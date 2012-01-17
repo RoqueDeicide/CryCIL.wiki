@@ -15,4 +15,4 @@ Secret!
 * [mono] Upgraded to version 2.10.8.
 * [CryMono] Added special CallMethod template to IMonoClass to easily obtain the unboxed result after calling.
 * [SampleProject] Set up proper hit / damage handling in GameDll.
-* [C#] Scripts provided in *.cs form are now scanned for usings to automatically load assembly references, if they had not already been loaded.
+* [CryBrary] Scripts provided in *.cs form are now scanned for usings to automatically load assembly references, if they had not already been loaded.
