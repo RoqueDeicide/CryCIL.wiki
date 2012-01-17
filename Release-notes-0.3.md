@@ -5,11 +5,6 @@ CryMono 0.3 is the next major release we have planned for CryMono.
 Secret!
 
 # Changelog
-[CryMono] = C++ backend
-[CryBrary] = C# base class library.
-[SampleProject] = C# / C++ sample project included with CryMono.
-[mono] = Mono framework.
-
 * Cleaned up initialization process.
 * [CryMono] Fix: Replaced dummy memory usage 1337Kb with actual CryMono.dll + CryBrary.dll memory usage being logged after initialization.
 * [mono] Upgraded to version 2.10.8.
