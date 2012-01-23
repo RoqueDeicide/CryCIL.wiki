@@ -14,3 +14,6 @@ Secret!
 * [C++] Added Set/GetProperty and Set/GetField methods to IMonoClass and IMonoObject.
 * [C++] Fixed issue causing created IMonoObjects and IMonoClasses to be locked into one place in memory, causing big performance issues.
 * [C++] Added garbage collection support to C++-created IMonoArrays.
+* [C#] Split BaseEntity into StaticEntity and Entity classes, now includes model support.
+* [C#] Expanded Entity classes to feature common callbacks.
+* [C#] Added support for Entities to have property properties, instead of just field properties.
