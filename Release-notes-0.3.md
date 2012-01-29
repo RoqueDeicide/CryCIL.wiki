@@ -25,4 +25,8 @@ Secret!
 * [C#] Added rudimentary Engine scriptbinds (CryPhysicalWorld, Cry3DEngine & CryRenderer)
 * [C++] Removed IMonoScript, scripts are now handled using IMonoClass. (Previously only used for classes / structs constructed and handled entirely in C++)
 * [C++] Improved reliability of finding methods within IMonoClass.
-* [C++] Replaced IMonoScriptSystem::InstantiateClass with IMonoScriptSystem::GetCryBraryAssembly. (Utilize IAssembly::InstantiateClass instead)
+* [C++] Removed IMonoScriptSystem::InstantiateClass. (Utilize IMonoAssembly::InstantiateClass instead)
+* [C++] Added GetCryBraryAssembly method to IMonoScriptSystem for easy access of default mono types etc.
+* [C++] Removed IMonoScriptSystem::GetCustomClass. (Use IMonoAssembly::GetCustomClass instead)
+* [C++] Added IMonoClass::Instantiate.
+* [C++] Replaced IMonoConverter::CreateObjectOfCustomType with simplified ToManagedType method.
