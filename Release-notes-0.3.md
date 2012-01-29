@@ -30,3 +30,4 @@ Secret!
 * [C++] Removed IMonoScriptSystem::GetCustomClass. (Use IMonoAssembly::GetCustomClass instead)
 * [C++] Added IMonoClass::Instantiate.
 * [C++] Replaced IMonoConverter::CreateObjectOfCustomType with simplified ToManagedType method.
+* [C++] Added IMonoConverter::ToClass method to easily convert managed classes and instances to IMonoClass types.
