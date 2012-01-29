@@ -11,7 +11,7 @@ Secret!
 * [C++] Added special CallMethod template to IMonoClass to easily obtain the unboxed result after calling.
 * [C++] Set up proper hit / damage handling in GameDll. (SampleProject)
 * [CryBrary] Scripts provided in *.cs form are now scanned for usings to automatically load assembly references, if they had not already been loaded.
-* [C++] Added Set/GetProperty and Set/GetField methods to IMonoClass and IMonoObject.
+* [C++] Added Set/GetProperty and Set/GetField methods to IMonoClass.
 * [C++] Fixed issue causing created IMonoObjects and IMonoClasses to be locked into one place in memory, causing big performance issues.
 * [C++] Added garbage collection support to C++-created IMonoArrays.
 * [C#] Split BaseEntity into StaticEntity and Entity classes, now includes model support.
