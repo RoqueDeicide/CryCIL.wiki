@@ -31,3 +31,4 @@ Secret!
 * [C++] Added IMonoClass::Instantiate.
 * [C++] Replaced IMonoConverter::CreateObjectOfCustomType with simplified ToManagedType method.
 * [C++] Added IMonoConverter::ToClass method to easily convert managed classes and instances to IMonoClass types.
+* [C#] Added support for CryScriptCompiler handling custom types inheriting from only CryScriptInstance.
