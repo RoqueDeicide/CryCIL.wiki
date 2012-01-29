@@ -17,3 +17,11 @@ Secret!
 * [C#] Split BaseEntity into StaticEntity and Entity classes, now includes model support.
 * [C#] Expanded Entity classes to feature common callbacks.
 * [C#] Added support for Entities to have property properties, instead of just field properties.
+* [C#] Added default value support to EditorProperty attributes.
+* [C++] Added mono::object struct for handling of unknown managed objects.
+* [C#] Added support for Entity flownodes.
+* [C#] Added Entity physicalization implementation.
+* [C++] Moved exception handling of invoked managed methods to C++ for better handling and reliability.
+* [C#] Added rudimentary Engine scriptbinds (CryPhysicalWorld, Cry3DEngine & CryRenderer)
+* [C++] Removed IMonoScript, scripts are now handled using IMonoClass. (Previously only used for classes / structs constructed and handled entirely in C++)
+* [C++] Improved reliability of finding methods within IMonoClass.
