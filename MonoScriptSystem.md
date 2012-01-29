@@ -22,12 +22,21 @@ The ScriptCompiler will automatically load, register and store a specific set of
 The types recognized are listed below;
 
 * BasePlayer
+
 Classes found inheriting from BasePlayer will be stored and registered using ActorSystem.RegisterActorClass.
+
 * StaticEntity
+
 Basic entity implementation, will be automatically stored and registered on startup.
+
 * Entity
+
 Sophisticated and more performance demanding entity, based on StaticEntity. Allows for more advanced behaviour such as velocity.
+
 * BaseGameRules
+
 Basic game rules implementation; will automatically be registered if found.
+
 * CryScriptInstance
+
 Classes inheriting from CryScriptInstance and not any of the types above will be stored, but not loaded. This allows for usage of CryMono methods for instantiating and managing types via C++ for custom types.
