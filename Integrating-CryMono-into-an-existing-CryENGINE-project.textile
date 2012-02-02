@@ -26,7 +26,7 @@
 <pre><code>m_pCryMono->PostInit();</code></pre>
 # Add after returnCode = m_pMod->Update(haveFocus, updateFlags); in CGameStartup::Update:
 <pre><code>if(gEnv->pMonoScriptSystem)
-	gEnv->pMonoScriptSystem->Update();</code></pre>
+	gEnv->pMonoScriptSystem->Update(gEnv->pTimer->GetFrameTime());</code></pre>
 # Add:
 <pre><code>bool CGameStartup::InitCryMono()
 {
