@@ -2,7 +2,8 @@
 CryMono 0.3 is the next major release we have planned for CryMono.
 
 # Highlights
-Secret!
+* Revised EntitySystem featuring physicalization, model loading, entity flownodes and more.
+* Improved C++ interfaces.
 
 # Changelog
 * Cleaned up initialization process.
