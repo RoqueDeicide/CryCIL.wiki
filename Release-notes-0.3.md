@@ -1,5 +1,5 @@
 # CryMono 0.3
-CryMono 0.3 is the next major release we have planned for CryMono.
+CryMono 0.3 shipped with a major EntitySystem refactorization, allowing for entity physicalization and more.
 
 # Highlights
 * Revised EntitySystem featuring physicalization, model loading, entity flownodes and more.
