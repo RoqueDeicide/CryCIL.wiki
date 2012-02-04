@@ -1,5 +1,5 @@
 # CryMono 0.2
-CryMono 0.2 is the latest version of CryMono. This release will focus on improving existing functionality and also introducing Flowgraph node creation via C#.
+CryMono 0.2 focused on improving existing functionality and also introducing Flowgraph node creation via C#.
 
 # Highlights
 * C# Flownode creation support.
