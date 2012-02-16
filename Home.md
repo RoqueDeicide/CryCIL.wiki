@@ -26,5 +26,3 @@ Shipped with CryMono 0.2, handles registering flow nodes and serves as a way for
 A multi-purpose class used for logging and handling of CVars / CCommands.
 
 ### [[GameRules]]
-
-### [[ScriptCompiler]]
