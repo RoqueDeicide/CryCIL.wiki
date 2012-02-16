@@ -1,6 +1,6 @@
 # Latest CryMono version
 * Current Version:  [[0.3|Release-notes-0.3]]
-* Next Release: [[0.4]]
+* Next Release: [[0.4|Release-notes-0.3]]
 
 For detailed update information on earlier versions, see [[Release Notes]].
 
