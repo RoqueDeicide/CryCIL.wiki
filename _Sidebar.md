@@ -1,12 +1,8 @@
 ## Usage Guide
 * Creating an Entity
-
 Spawning entities
-
 Loading objects
-
 Playing animations
-
 Editor properties
 
 * Creating a Player
@@ -30,7 +26,5 @@ Spawning actors
 * Realtime Scripting
 * Networking
 * Input
-
 Mouse input
-
 Keyboard input
