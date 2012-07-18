@@ -1,11 +1,18 @@
 ## Usage Guide
 * Creating an Entity
-*      Spawning entities
-*      Loading objects
-*      Playing animations
-*      Editor properties
+
+Spawning entities
+
+Loading objects
+
+Playing animations
+
+Editor properties
+
 * Creating a Player
-*      Spawning actors
+
+Spawning actors
+
 * Creating a Gamemode
 * Creating a Flownode
 * Creating unit tests
@@ -23,5 +30,7 @@
 * Realtime Scripting
 * Networking
 * Input
-*      Mouse input
-*      Keyboard input
+
+Mouse input
+
+Keyboard input
