@@ -3,7 +3,7 @@
 ** Spawning entities
 ** Loading objects
 ** Playing animations
-*** Editor properties
+** Editor properties
 
 * Creating a Player
 ** Spawning actors
