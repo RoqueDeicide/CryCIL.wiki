@@ -6,9 +6,7 @@
 * * Editor properties
 
 * Creating a Player
-
-Spawning actors
-
+* * Spawning actors
 * Creating a Gamemode
 * Creating a Flownode
 * Creating unit tests
@@ -26,5 +24,5 @@ Spawning actors
 * Realtime Scripting
 * Networking
 * Input
-Mouse input
-Keyboard input
+* * Mouse input
+* * Keyboard input
