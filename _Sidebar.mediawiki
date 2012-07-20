@@ -1,5 +1,5 @@
 == Usage Guide ==
-* [](Creating an Entity)
+* [[Creating an Entity]]
 ** Spawning entities
 ** Loading objects
 ** Playing animations
