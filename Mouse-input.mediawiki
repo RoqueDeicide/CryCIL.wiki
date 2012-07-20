@@ -1,5 +1,6 @@
-<code>Input.MouseEvents += ProcessMouseEvents;
- 
+<code>
+Input.MouseEvents += ProcessMouseEvents;
+
 private void ProcessMouseEvents(MouseEventArgs e)
 {
 }</code>
