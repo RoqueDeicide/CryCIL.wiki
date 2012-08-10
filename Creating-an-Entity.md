@@ -4,10 +4,8 @@ Entities make up the bulk of the game world in the CryENGINE; they allow you to 
 
 In CryMono, your custom entities need to derive from the Entity class. The bare minimum for your custom entity to function is therefore as follows:
 
-public class MyEntity : Entity
-{
- 
-}
+`public class MyEntity : Entity {}`
+
 Whilst not enforced by the compiler, it's considered good practice to keep your entity scripts stored under Game/Scripts/Entities/ and in an appropriate subfolder. Any entities in C# files (using the .cs extension) will automatically be included by the compiler. For example, a Dog entity might be saved as Game/Scripts/Entities/Animals/Dog.cs.
 
 ## Entity Properties
