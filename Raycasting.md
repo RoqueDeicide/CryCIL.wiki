@@ -13,5 +13,5 @@ Lets say that you have rifle with the barrel at 12, 50, 128, and shoot it upward
 	if(numHits > 0)
 	{
 		// Draw a red sphere at the hit point for three seconds
-		Debug.DrawSphere(hits.Point, 0.3f, Color.Red, 3.0f);
+		Debug.DrawSphere(rayHit.Point, 0.3f, Color.Red, 3.0f);
 	} 
