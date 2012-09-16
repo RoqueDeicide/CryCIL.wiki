@@ -1,4 +1,4 @@
-# Exposing C++ Functions
+## Exposing C++ Functions
 In order to expose C++ functions and variable to the scripts, it's necessary to implement a new class. The easiest way to do this is by deriving the IMonoScriptBind class which provides most of the functionalities.
 
 **C++**
