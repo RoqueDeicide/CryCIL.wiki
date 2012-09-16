@@ -1,5 +1,4 @@
 
-
 ## Exposing C++ Functions
 In order to expose C++ functions and variable to the scripts, it's necessary to implement a new class. The easiest way to do this is by deriving the IMonoScriptBind class which provides most of the functionalities.
 
@@ -38,3 +37,6 @@ In order to expose C++ functions and variable to the scripts, it's necessary to 
 			}
 		}
 	}
+
+Using the code above, the user can then call the C++ Log method as followed:
+`NativeLoggingMethods.Log("myString");`
