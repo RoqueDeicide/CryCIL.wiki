@@ -6,7 +6,7 @@ In CryMono, your custom players need to derive from the Actor class. No actual c
 
 `public class Player : Actor  {}`
 
-**Note: Actor types deriving from CryEngine.Actor will use a custom IActor implementation contained in CryMono.dll, to utilize your own please derive from CryEngine.NativeActor. **
+*Note: Actor types deriving from CryEngine.Actor will use a custom IActor implementation contained in CryMono.dll, to utilize your own please derive from CryEngine.NativeActor.*
 
 ## Spawning the Player
 
