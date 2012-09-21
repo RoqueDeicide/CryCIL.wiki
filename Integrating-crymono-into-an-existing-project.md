@@ -31,7 +31,9 @@ Following a successful build, CryMono.dll and CryBrary.dll should now be located
 
 First up, you need to include the CryMono headers into your game dll project. Open up the projects Property Pages, and navigate to C /C++ -> General.
 
-Now, open up the Edit Dialog for the 'Additional Include Directories' property and add '..\..\CryMono\MonoDll\Headers\'.
+Now, open up the Edit Dialog for the 'Additional Include Directories' property and add 
+
+'..\..\CryMono\MonoDll\Headers\'.
 
 ### CryGame changes
 
@@ -44,7 +46,9 @@ See the official Plugin SDK guide, [here](https://github.com/hendrikp/Plugin_SDK
 #### ISystem.h
 
 1. Add after the IOutputPrintSink declaration: (struct IOutputPrintSink;)
+
 `struct IMonoScriptSystem;`
 
 2. Add to the end of the SSystemGlobalEnvironment struct declaration:
+
 `IMonoScriptSystem *pMonoScriptSystem;`
