@@ -28,4 +28,5 @@
 ** [[Keyboard input]]
 
 == Advanced ==
+* [[Integrating CryMono into an existing project]]
 * [[Integration between Mono and C++]]
