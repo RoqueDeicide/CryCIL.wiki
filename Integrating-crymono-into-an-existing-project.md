@@ -33,7 +33,7 @@ First up, you need to include the CryMono headers into your game dll project. Op
 
 Now, open up the Edit Dialog for the 'Additional Include Directories' property and add 
 
-'..\..\CryMono\MonoDll\Headers\'.
+`..\..\CryMono\MonoDll\Headers\`.
 
 ### CryGame changes
 
