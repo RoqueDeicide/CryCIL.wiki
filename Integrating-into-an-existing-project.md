@@ -6,6 +6,18 @@ For teams who wish to supplement their existing C++ codebase with CryMono for sc
 
 Firstly, download the latest CryMono required core files via the [Angry Boids](https://github.com/inkdev/AngryBoids) repository. On that page, extract Bin32/Plugins/mono.exe, Bin32/Plugins/mono-2.0.dll, Bin64/Plugins/mono.exe, Bin64/Plugins/mono-2.0.dll & Engine/Mono and copy them over to your local build.
 
+### Updating CryENGINE interfaces
+
+#### ISystem.h
+
+1. Add after the IOutputPrintSink declaration: (struct IOutputPrintSink;)
+
+`struct IMonoScriptSystem;`
+
+2. Add to the end of the SSystemGlobalEnvironment struct declaration:
+
+`IMonoScriptSystem *pMonoScriptSystem;`
+
 ## Compiling CryMono
 
 Now, you're going to need to choose whether to download the latest stable version (Recommended for new users), or to download from our main development branch. After downloading the files above, extract the folder contained within to the Code directory of your CryENGINE installation.
@@ -35,20 +47,6 @@ Now, open up the Edit Dialog for the 'Additional Include Directories' property a
 
 `..\..\CryMono\MonoDll\Headers\`.
 
-### CryGame changes
-
-#### Installing the Plugin SDK
+### Installing the Plugin SDK
 
 See the official Plugin SDK guide, [here](https://github.com/hendrikp/Plugin_SDK/blob/master/readme.md).
-
-### Updating CryENGINE interfaces
-
-#### ISystem.h
-
-1. Add after the IOutputPrintSink declaration: (struct IOutputPrintSink;)
-
-`struct IMonoScriptSystem;`
-
-2. Add to the end of the SSystemGlobalEnvironment struct declaration:
-
-`IMonoScriptSystem *pMonoScriptSystem;`
