@@ -37,6 +37,8 @@ Now, open up the Edit Dialog for the 'Additional Include Directories' property a
 
 #### Installing the Plugin SDK
 
+See the official Plugin SDK guide, [here](https://github.com/hendrikp/Plugin_SDK/blob/master/readme.md).
+
 ### Updating CryENGINE interfaces
 
 #### ISystem.h
