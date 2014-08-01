@@ -1,1 +1,0 @@
-To create an actor, see `Actor.Create`. Otherwise, "spawning" is mostly referred to the process of relocating the player from another position. (For example the default position at 0, 0, 0) This can be done using an actor's Position property.
