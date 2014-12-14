@@ -1,5 +1,5 @@
 ## Wiki Contents
-* Installation
+* [Installation](https://github.com/RoqueDeicide/CryCIL/wiki/Installation)
 * Structure
   * Native Library (MonoInterface)
   * Managed Library (Cryambly)
