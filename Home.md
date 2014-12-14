@@ -1,0 +1,24 @@
+## Wiki Contents
+* Installation
+* Structure
+  * Native Library (MonoInterface)
+  * Managed Library (Cryambly)
+* Usage
+  * Startup and Shutdown
+  * Interop between C++ and CIL
+  * Native API
+    * Listeners
+      * Initialization stages
+      * Interop classes
+    * Mono API
+      * Objects
+      * Methods
+      * Classes
+      * Assemblies
+      * Boxing/Unboxing
+    * Extra utilities
+      * Lists
+      * Texts
+  * Managed API
+    * Console and file logging
+* History
