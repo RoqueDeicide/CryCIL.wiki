@@ -3,7 +3,7 @@
 * [Structure](https://github.com/RoqueDeicide/CryCIL/wiki/Structure)
   * [Native Library (MonoInterface)](https://github.com/RoqueDeicide/CryCIL/wiki/Native-Library-Structure)
   * [Managed Library (Cryambly)](https://github.com/RoqueDeicide/CryCIL/wiki/Managed-Library-Structure)
-* Usage
+* [Usage](https://github.com/RoqueDeicide/CryCIL/wiki/General-Usage)
   * Startup and Shutdown
   * Interop between C++ and CIL
   * Native API
