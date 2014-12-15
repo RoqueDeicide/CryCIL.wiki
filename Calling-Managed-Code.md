@@ -54,9 +54,9 @@ IMonoClass *fooClass = assembly->GetClass("SomeNamespace", "FooClass");
 // So lets create an array of parameters.
 IMonoArray *params = MonoEnv->CreateArray(3, true);
 // Our method is supposed to accept int, string and Vector3 as arguments.
-params->At(Box(10));
-params->At(ToMonoString("Some text."));
-params->At(Box(Vec3(10.0f, 10.0f, 10.0f)));
+params->At(0) = Box(10);
+params->At(1) = ToMonoString("Some text.");
+params->At(2) = Box(Vec3(10.0f, 10.0f, 10.0f));
 // Now we can get the method.
 IMonoMethod *booMethod = fooClass->GetMethod("Boo", params);
 ```
@@ -152,4 +152,56 @@ IMonoMethod *booMethod =
         "Boo",
         "System.Int32,System.String,CryCil.Mathematics.Vector3"
     );
+```
+
+### Invocation
+
+#### IMonoMethod::Invoke methods
+Somewhat slow way, but the most dynamic one: you can invoke different functions using the same code. There are two overloads of _Invoke_ method, one uses a Mono array for parameters, another uses unmanaged array of pointers to parameters. Also this is the only way of invocation of virtual methods.
+
+**Sample code:**
+
+* With Mono array.
+
+```cpp
+// Create the list of parameters, if we got the method wrapper using one, then we can use it.
+IMonoArray *params = MonoEnv->CreateArray(3, true);
+// Our method is supposed to accept int, string and Vector3 as arguments.
+params->At(0) = Box(10);
+params->At(1) = ToMonoString("Some text.");
+params->At(2) = Box(Vec3(10.0f, 10.0f, 10.0f));
+// Invoke the method, our method is static, so we pass null pointer as first parameter.
+mono::object result = booMethod->Invoke(nullptr, params);
+```
+
+* With unmanaged array.
+
+```cpp
+// Create the list of parameters, if we got the method wrapper using one, then we can use it.
+void *params[3];
+// Our method is supposed to accept int, string and Vector3 as arguments.
+int number(10);
+const char *text = "Some text";
+Vec3 vector(10.0f, 10.0f, 10.0f);
+// As you can see, no boxing, which means this way somewhat quicker.
+params[0] = &number;
+params[1] = text;
+params[2] = &vector;
+// Invoke the method, our method is static, so we pass null pointer as first parameter.
+mono::object result = booMethod->Invoke(nullptr, params);
+```
+
+#### Unmanaged thunks
+**Unmanaged thunks** a standard function pointers, which means they are invoked in the same way as any C/C++ function, they skip a lot of code, however they may require a lot of boxing of value type objects. It is recommended to use thunks unless you may have to invoke different methods or you need to invoke virtual methods, since attempting to get unmanaged thunk for virtual method is guaranteed to throw an error.
+
+**Sample code:**
+```cpp
+// Get unmanaged thunk.
+void *thunkPtr = booMethod->UnmanagedThunk;
+// We need an appropriate signature to be able to invoke it. Read IMonoMethod::UnmanagedThunk documentation to 
+// learn about signatures.
+void(*booThunk)(int,mono::string,mono::vector3,mono::exception *) = 
+    (void(*)(int,mono::string,mono::vector3,mono::exception *))thunkPtr;
+// Invoke it.
+booThunk(10, ToMonoString("Some Text"), Box(Vec3(10.0f, 10.0f, 10.0f)));
 ```
