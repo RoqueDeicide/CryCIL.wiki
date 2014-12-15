@@ -1,7 +1,7 @@
 **CryCIL** is a bridge between **CIL** code and native C++-based **CryEngine** interface. Its usage mostly consists of using built-in managed interfaces with **CryEngine** subsystems and establishing new ones.
 
 ### Initialization
-When developing projects with use of **CryCIL**, the latter must be properly initialized before used. The process of initialization is complex and there mechanisms in place that allow coders to observe its stages while executing some of their logic. A special concept of initialization stages is available allowing sequencing of initialization process of any internal and external subsystem.
+When developing projects with use of **CryCIL**, the latter must be properly initialized before used. [The process of initialization](https://github.com/RoqueDeicide/CryCIL/wiki/Starting-up-and-Shutting-down) is complex and there mechanisms in place that allow coders to observe its stages while executing some of their logic. A special concept of initialization stages is available allowing sequencing of initialization process of any internal and external subsystem.
 
 ### Observation
 **CryCIL** implements _Observer design pattern_ with **IMonoSystemListener** type in native code and **MonoInterface** events in managed code. They provide means of observing initialization, update and shutdown processes.
