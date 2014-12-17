@@ -4,7 +4,7 @@
 
 ### Setup
 * [Installation](https://github.com/RoqueDeicide/CryCIL/wiki/Installation)
-* Integration
+* [Integration](https://github.com/RoqueDeicide/CryCIL/wiki/Integration)
 * [Startup and Shutdown](https://github.com/RoqueDeicide/CryCIL/wiki/Starting-up-and-Shutting-down)
 
 ### Concepts
