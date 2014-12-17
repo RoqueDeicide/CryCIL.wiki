@@ -1,6 +1,8 @@
 ## Files and Folders
 In order to properly integrate **CryCIL** into your project you will need at least one file: **IMonoInterface.h**; you can also use the file **CryCilHeader.h** which is not necessary, but, it's convenient. Both files are located within the [repository](https://github.com/RoqueDeicide/CryCIL) in the **MonoInterface** folder. When you download them, make sure you use appropriate version, that is the same as the one you downloaded from [Releases](https://github.com/RoqueDeicide/CryCIL/releases). Each release has a tag which you can use to get to the required code quickly.
 
+You need to familiarize yourself with the folders that are used by **CryCIL** when loading managed code. There are two folders that are searched for assemblies: _\Bin32/64\Modules\CryCIL\_ is searched for assemblies that are common for all games; _\\&lt;Game folder&gt;\Modules\CryCIL\\_ is searched for assemblies that are specific to the loaded game.
+
 ## Code Setup
 
 ### Common Actions
