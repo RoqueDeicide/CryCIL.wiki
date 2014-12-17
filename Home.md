@@ -8,6 +8,7 @@
 * [Startup and Shutdown](https://github.com/RoqueDeicide/CryCIL/wiki/Starting-up-and-Shutting-down)
 
 ### Concepts
+* History
 * [Structure](https://github.com/RoqueDeicide/CryCIL/wiki/Structure)
   * [Native Library (MonoInterface)](https://github.com/RoqueDeicide/CryCIL/wiki/Native-Library-Structure)
   * [Managed Library (Cryambly)](https://github.com/RoqueDeicide/CryCIL/wiki/Managed-Library-Structure)
@@ -16,11 +17,11 @@
     * [Invoking native functions from Mono](https://github.com/RoqueDeicide/CryCIL/wiki/Calling-Native-Code)
     * [Invoking Mono functions from C++ DLL](https://github.com/RoqueDeicide/CryCIL/wiki/Calling-Managed-Code)
     * Data Marshalling
-
-### API Reference
 * Listeners
   * Initialization stages
   * Interop classes
+
+### API Reference
 * Mono API
   * Objects
   * Methods
@@ -32,4 +33,3 @@
   * Texts
 * Managed API
     * Console and file logging
-* History
