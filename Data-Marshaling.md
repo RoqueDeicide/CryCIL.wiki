@@ -49,3 +49,19 @@ if (Unbox<bool>(booClass->GetField(booObj, "BooleanVal")))
     CryLogAlways("The field is true.");
 }
 ```
+
+### Accessing Properties
+Since properties are essentially methods, working with them has a degree of similarity to method invocation. This means that you can get and set properties not only on managed reference-type objects, but also on C++ objects that are not even defined in **CIL**! Working with properties for managed reference-type objects is exactly the same as working with fields.
+
+Sample code:
+
+```cpp
+// Get DateTime class.
+IMonoClass *dateTime = MonoEnv->CoreLibrary->GetClass("System", "DateTime");
+// Create unsigned 64-bit integer.
+unsigned __int64 longInteger = 1000000000000;
+// Get property Hour from that integer.
+int hour = Unbox<int>(dateTime->GetProperty(&longInteger, "Hour"));
+// This will print 3.
+CryLogAlways("%d", hour);
+```
