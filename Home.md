@@ -11,11 +11,10 @@
 * [Structure](https://github.com/RoqueDeicide/CryCIL/wiki/Structure)
   * [Native Library (MonoInterface)](https://github.com/RoqueDeicide/CryCIL/wiki/Native-Library-Structure)
   * [Managed Library (Cryambly)](https://github.com/RoqueDeicide/CryCIL/wiki/Managed-Library-Structure)
-* [Usage](https://github.com/RoqueDeicide/CryCIL/wiki/General-Usage)
-  * [Interop between C++ and CIL](https://github.com/RoqueDeicide/CryCIL/wiki/Interop-between-C---and-CIL)
-    * [Invoking native functions from Mono](https://github.com/RoqueDeicide/CryCIL/wiki/Calling-Native-Code)
-    * [Invoking Mono functions from C++ DLL](https://github.com/RoqueDeicide/CryCIL/wiki/Calling-Managed-Code)
-    * Data Marshalling
+* [Interop between C++ and CIL](https://github.com/RoqueDeicide/CryCIL/wiki/Interop-between-C---and-CIL)
+  * [Invoking native functions from Mono](https://github.com/RoqueDeicide/CryCIL/wiki/Calling-Native-Code)
+  * [Invoking Mono functions from C++ DLL](https://github.com/RoqueDeicide/CryCIL/wiki/Calling-Managed-Code)
+  * Data Marshalling
 * Listeners
   * Initialization stages
   * Interop classes
