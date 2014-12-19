@@ -72,29 +72,50 @@ CryLogAlways("%d", hour);
 **Marshal** class still works in **Mono**, which means you can easily marshal arrays and do any custom data format conversion. It can be done by using **IntPtr** objects extensively.
 
 ```cs
-// Let's say we have an object that has int object that represents a number of
-// ushort numbers that are valid in a fixed size array of 1020 bytes that follows.
-IntPtr ptr = GetIntPtr();            // This is a pointer to the object in unmanaged memory.
-int objectCount = Marshal.ReadInt32(ptr);
-ushort[] validNumbers = new ushort[objectCount];
-Marshal.Copy(ptr + 4, validNumbers, 0, objectCount);
+using System;
+using System.Runtime.InteropServices;
+
+namespace Test
+{
+    public class Foo
+    {
+        public ushort[] Numbers;
+        public Foo(IntPtr ptr)
+        {
+            // Let's say we have an object that has int object that represents a number of
+            // ushort numbers that are valid in a fixed size array of 1020 bytes that follows.
+            int objectCount = Marshal.ReadInt32(ptr);
+            this.Numbers = new ushort[objectCount];
+            Marshal.Copy(ptr + 4, this.Numbers, 0, objectCount);
+        }
+    }
+}
 ```
 
 ### Pointer Dereferencing
 Pointers in C# internally are perfect equivalents of pointers in C/C++. This means that aside from compile-time restrictions, they are essentially the same as native pointers. Hence above code can be written like this (and it might actually be faster):
 
 ```cs
-unsafe
+using System;
+using System.Runtime.InteropServices;
+
+namespace Test
 {
-    // Let's say we have an object that has int object that represents a number of
-    // ushort numbers that are valid in a fixed size array of 1020 bytes that follows.
-    IntPtr ptr = GetIntPtr();      // This is a pointer to the object in unmanaged memory.
-    int objectCount = *((int *)ptr.ToPointer());
-    ushort[] validNumbers = new ushort[objectCount];
-    ushort *validNumbersPtr = (ushort *)(ptr + 4).ToPointer();
-    for (int i = 0; i < objectCount; i++)
+    public class Foo
     {
-        validNumbers[i] = validNumbersPtr[i];
+        public ushort[] Numbers;
+        public Foo(IntPtr ptr)
+        {
+            // Let's say we have an object that has int object that represents a number of
+            // ushort numbers that are valid in a fixed size array of 1020 bytes that follows.
+            int objectCount = *((int *)ptr.ToPointer());
+            this.Numbers = new ushort[objectCount];
+            ushort *validNumbersPtr = (ushort *)(ptr + 4).ToPointer();
+            for (int i = 0; i < objectCount; i++)
+            {
+                this.Numbers[i] = validNumbersPtr[i];
+            }
+        }
     }
 }
 ```
