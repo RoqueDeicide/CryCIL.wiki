@@ -119,3 +119,31 @@ namespace Test
     }
 }
 ```
+
+## Boxing/Unboxing
+(Un)Boxing is a process of transfering value-type object (from)to managed memory. In C# it's by simply converting the object (from)to **object**. In C++ the process is slightly more complicated.
+
+### Boxing in C++
+Boxing in C++ requires a special code that gets the pointer to **IMonoClass** that represents the value-type object, then its method _Box_ to actually box the object.
+
+```cpp
+IMonoClass *klass = (some assembly)->GetClass("Whatever", "FooClass");
+klass->Box(our object);
+```
+
+**IMonoInterface.h** defines a number of overloads of global function _Box_ that makes boxing a bit more convenient. It's best to encapsulate the code in such overload to optimize the workflow:
+
+```cpp
+inline mono::object Box(FooClass &obj)
+{
+    IMonoClass *klass = (some assembly)->GetClass("Whatever", "FooClass");
+    return klass->Box(our object);
+}
+```
+
+### Unboxing in C++
+Unboxing is a very simple procedure that only requires usage of one global function _Unbox<T>()_:
+
+```cpp
+FooClass obj = Unbox<FooClass>(something);
+```
