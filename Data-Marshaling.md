@@ -65,3 +65,36 @@ int hour = Unbox<int>(dateTime->GetProperty(&longInteger, "Hour"));
 // This will print 3.
 CryLogAlways("%d", hour);
 ```
+
+## Direct Memory Transfer
+
+### System.Runtime.InteropServices.Marshal
+**Marshal** class still works in **Mono**, which means you can easily marshal arrays and do any custom data format conversion. It can be done by using **IntPtr** objects extensively.
+
+```cs
+// Let's say we have an object that has int object that represents a number of
+// ushort numbers that are valid in a fixed size array of 1020 bytes that follows.
+IntPtr ptr = GetIntPtr();            // This is a pointer to the object in unmanaged memory.
+int objectCount = Marshal.ReadInt32(ptr);
+ushort[] validNumbers = new ushort[objectCount];
+Marshal.Copy(ptr + 4, validNumbers, 0, objectCount);
+```
+
+### Pointer Dereferencing
+Pointers in C# internally are perfect equivalents of pointers in C/C++. This means that aside from compile-time restrictions, they are essentially the same as native pointers. Hence above code can be written like this (and it might actually be faster):
+
+```cs
+unsafe
+{
+    // Let's say we have an object that has int object that represents a number of
+    // ushort numbers that are valid in a fixed size array of 1020 bytes that follows.
+    IntPtr ptr = GetIntPtr();      // This is a pointer to the object in unmanaged memory.
+    int objectCount = *((int *)ptr.ToPointer());
+    ushort[] validNumbers = new ushort[objectCount];
+    ushort *validNumbersPtr = (ushort *)(ptr + 4).ToPointer();
+    for (int i = 0; i < objectCount; i++)
+    {
+        validNumbers[i] = validNumbersPtr[i];
+    }
+}
+```
