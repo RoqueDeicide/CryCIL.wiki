@@ -1,5 +1,3 @@
-***Under reconstruction***
-
 ## Table of Contents
 
 ### Setup
