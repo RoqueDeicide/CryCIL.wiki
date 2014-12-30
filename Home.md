@@ -14,7 +14,7 @@
   * [Invoking Mono functions from C++ DLL](https://github.com/RoqueDeicide/CryCIL/wiki/Calling-Managed-Code)
   * [Data Marshaling](https://github.com/RoqueDeicide/CryCIL/wiki/Data-Marshaling)
 * [Observation](https://github.com/RoqueDeicide/CryCIL/wiki/Observing)
-  * Initialization stages
+  * [Initialization stages](https://github.com/RoqueDeicide/CryCIL/wiki/Initialization-Stages)
   * Interop classes
 
 ### API Reference
