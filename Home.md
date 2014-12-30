@@ -13,7 +13,7 @@
   * [Invoking native functions from Mono](https://github.com/RoqueDeicide/CryCIL/wiki/Calling-Native-Code)
   * [Invoking Mono functions from C++ DLL](https://github.com/RoqueDeicide/CryCIL/wiki/Calling-Managed-Code)
   * [Data Marshaling](https://github.com/RoqueDeicide/CryCIL/wiki/Data-Marshaling)
-* Listeners
+* [Observation](https://github.com/RoqueDeicide/CryCIL/wiki/Observing)
   * Initialization stages
   * Interop classes
 
