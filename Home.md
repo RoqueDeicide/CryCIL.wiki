@@ -5,7 +5,7 @@
 * [Integration](https://github.com/RoqueDeicide/CryCIL/wiki/Integration)
 
 ### Concepts
-* History
+* [History](https://github.com/RoqueDeicide/CryCIL/wiki/History)
 * [Structure](https://github.com/RoqueDeicide/CryCIL/wiki/Structure)
   * [Native Library (MonoInterface)](https://github.com/RoqueDeicide/CryCIL/wiki/Native-Library-Structure)
   * [Managed Library (Cryambly)](https://github.com/RoqueDeicide/CryCIL/wiki/Managed-Library-Structure)
