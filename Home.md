@@ -20,7 +20,7 @@
 ### API Reference
 * Mono API
   * [Objects](https://github.com/RoqueDeicide/CryCIL/wiki/Working-with-Mono-objects)
-  * Methods
+  * [Methods](https://github.com/RoqueDeicide/CryCIL/wiki/Working-with-IMonoMethod)
   * Classes
   * Assemblies
   * Boxing/Unboxing
