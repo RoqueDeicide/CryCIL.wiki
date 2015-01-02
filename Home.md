@@ -23,7 +23,6 @@
   * [Methods](https://github.com/RoqueDeicide/CryCIL/wiki/Working-with-IMonoMethod)
   * [Classes](https://github.com/RoqueDeicide/CryCIL/wiki/Working-with-IMonoClass)
   * [Assemblies](https://github.com/RoqueDeicide/CryCIL/wiki/Working-with-IMonoAssembly)
-  * Boxing/Unboxing
 * Extra utilities
   * Lists
   * Texts
