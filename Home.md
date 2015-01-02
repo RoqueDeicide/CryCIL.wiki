@@ -21,7 +21,7 @@
 * Mono API
   * [Objects](https://github.com/RoqueDeicide/CryCIL/wiki/Working-with-Mono-objects)
   * [Methods](https://github.com/RoqueDeicide/CryCIL/wiki/Working-with-IMonoMethod)
-  * Classes
+  * [Classes](https://github.com/RoqueDeicide/CryCIL/wiki/Working-with-IMonoClass)
   * Assemblies
   * Boxing/Unboxing
 * Extra utilities
