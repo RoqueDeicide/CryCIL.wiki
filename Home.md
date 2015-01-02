@@ -19,7 +19,7 @@
 
 ### API Reference
 * Mono API
-  * Objects
+  * [Objects](https://github.com/RoqueDeicide/CryCIL/wiki/Working-with-Mono-objects)
   * Methods
   * Classes
   * Assemblies
