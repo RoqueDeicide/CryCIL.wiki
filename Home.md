@@ -24,4 +24,4 @@
   * [Classes](https://github.com/RoqueDeicide/CryCIL/wiki/Working-with-IMonoClass)
   * [Assemblies](https://github.com/RoqueDeicide/CryCIL/wiki/Working-with-IMonoAssembly)
 * Managed API
-    * Console and file logging
+    * [Console and file logging](https://github.com/RoqueDeicide/CryCIL/wiki/CryEngine-Log-Interface)
